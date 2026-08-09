@@ -1,0 +1,20 @@
+{
+  "name": "autonomous-ai-persona-agent",
+  "version": "1.0.0",
+  "description": "Autonomous AI & Technology Persona Agent that discovers topics, applies editorial judgment, maintains persona voice, remembers past posts, and publishes continuously.",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "rss-parser": "^3.13.0",
+    "uuid": "^11.0.5"
+  }
+}
